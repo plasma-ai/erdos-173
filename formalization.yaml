@@ -19,11 +19,10 @@ project:
     ℚ(x) in ℂ for every real x, and its transfer from proper to weak
     measurable colorings.
   authors:
-    - "Jacob Parish"
+    - "Plasma AI"
   license: "Apache-2.0"
   responsible_maintainers:
-    - "Jacob Parish"
-    - "Andrew Turner"
+    - "Plasma AI"
 
 classification:
   arxiv: ["math.CO", "math.MG"]
